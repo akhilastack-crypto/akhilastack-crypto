@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi, I'm Akhila P
 
-<!--
-**akhilastack-crypto/akhilastack-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Data Science & Analytics Student  
+ Python / R Programming / Machine Learning / SQL / Tableau / HTML  
 
-Here are some ideas to get you started:
+ Interested in data analysis, machine learning models, and data visualization.  
+ Currently improving my skills through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Reach me: https://www.linkedin.com/in/akhila-p-22a09b393/
+
+---
+
+###  Skills & Tools
+- Python (Pandas, NumPy, Matplotlib, Scikit-learn)
+- R Programming
+- SQL
+- Machine Learning
+- Tableau
+- HTML
+
+---
+
+###  Projects
+-  House Price Prediction (Machine Learning)
+-  Sales Analysis Dashboard (Tableau)
+-  Time Series Analysis (Python)
+-  SQL Data Analysis Project
